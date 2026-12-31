@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electrical_Morphine_Placebo_2018",
-  "description": "This fNIRS (functional near-infrared spectroscopy) dataset examines how morphine affects cortical hemodynamic responses to painful electrical stimulation compared with placebo. Recordings target the medial frontopolar cortex (medial BA 10) in healthy participants. The dataset supports research on objective, neuroimaging-based markers of analgesic drug effects.",
-  "methods_description": "fNIRS data were acquired during painful electrical stimulation under three experimental conditions: baseline pain, morphine administration, and placebo treatment. Hemodynamic responses were measured in the medial frontopolar cortex.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 14 participants who received electrical pain stimulation at two intensity levels (VAS 3 and 7) before and after administration of morphine or placebo. It supports investigation of opioid analgesic effects on cortical hemodynamic responses to painful stimuli, particularly in the medial frontopolar cortex. The dataset includes 105 electrical-stimulation recordings and 8 tactile perception recordings.",
+  "methods_description": "fNIRS was recorded at a 25 Hz sampling rate during electrical pain stimulation (VAS 3 and 7) before and after morphine or placebo administration. Recordings are stored in SNIRF format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "pain"
     },
     {
       "term": "Morphine",
@@ -32,20 +32,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009020"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
-    },
-    {
       "term": "Placebos",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010919"
     },
     {
-      "term": "electrical pain stimulation"
+      "term": "electrical stimulation"
     },
     {
-      "term": "frontopolar cortex"
+      "term": "medial frontopolar cortex"
     }
   ],
   "related_identifiers": [
@@ -81,9 +76,6 @@
     {
       "funder_name": "NIH-NIGMS",
       "award_number": "1-R01-GM122405"
-    },
-    {
-      "funder_name": "The Mayday Fund"
     }
   ],
   "resource_type_specific": "fNIRS Dataset",
@@ -97,8 +89,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "f55ce122920a0dc73a6ab75591e9a16df17e0c576bb8dc283b7edfa96b0ab587"
+  "source_hash": "a03372c83b1d767b42510820bdd10a6af2818c639661aabb2eb5bb6d7c4b2616"
 }
